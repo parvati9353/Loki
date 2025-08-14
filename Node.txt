@@ -1,0 +1,1 @@
+What is Node.js and why is it used for backend development? Name 3 advantages of using Node.js.
